@@ -1,3 +1,4 @@
+<img width="401" height="212" alt="Screenshot 2027-01-01 at 19-20-39 LCD Wizard - LVGL UI designer for Arduino displays" src="https://github.com/user-attachments/assets/cba4d8bd-ad42-4871-910d-e3c0d3ab8a71" />
 <img width="400" height="212" alt="Screenshot 2027-01-01 at 18-19-04 LCD Wizard - LVGL UI designer for Arduino displays" src="https://github.com/user-attachments/assets/b21211c6-85db-44ab-88e0-0ecae775b280" />
 <img width="400" height="210" alt="Screenshot 2027-01-01 at 18-18-52 LCD Wizard - LVGL UI designer for Arduino displays" src="https://github.com/user-attachments/assets/ad6308c2-f58e-4add-9756-6169100faeaa" />
 <img width="400" height="212" alt="Screenshot 2027-01-01 at 18-18-39 LCD Wizard - LVGL UI designer for Arduino displays" src="https://github.com/user-attachments/assets/37bcc25b-b402-4ed1-be70-f189e98a6848" />
