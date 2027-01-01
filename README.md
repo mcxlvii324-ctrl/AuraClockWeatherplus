@@ -24,54 +24,34 @@ AuraClockWeatherplus transforms your compact touchscreen ESP32-S3 board into a v
 🖥️ Interface & Features (5 Interactive Pages)
 
 Navigate smoothly across five dedicated screens designed specifically for the 1.9-inch touch display:
+## 🖥️ Screens (5 Interactive Pages)
 
-1. 🕒 Minimalist Big Clock
+### 1. 🕒 Big Clock
+* Large digits for easy distance reading, with the date shown above.
 
-• Displays the current time in bold, oversized digits for effortless readability across the room.
-• Shows the current date cleanly positioned above the clock.
+### 2. ⛅ Weather View
+* Live local forecast and temperature powered by MET Norway.
 
+### 3. 🖼️ Photo Frame
+* Plays all PNG and JPEG files from `/sdcard/photos` in a 9-second slideshow, with tap-to-skip.
 
-2. ⛅ Live Weather Station
+### 4. 🌈 Aura & Gravity Ball
+* Combines the ambient Aura background, a secondary clock, and live ESP32-S3 chip temperature.
+* **6-Axis Gravity Ball:** Uses the QMI8658 sensor so tilting the board rolls a color-shifting orb across the screen over the Aura layer.
 
-• Fetches real-time meteorological data powered by the MET Weather API.
-• Displays up-to-date local weather conditions and temperature at a glance.
+### 5. ⚙️ Settings
+* Adjusts screen brightness, tracks battery level, and manages Wi-Fi setup.
 
-3. 🖼️ SD Card Digital Photo Frame
+---
 
-• Automatically scans and reads all PNG and JPEG images stored inside the /sdcard/photos directory.
-• Auto-Slideshow: Transitions seamlessly to the next photo every 9 seconds.
-• Touch-to-Skip: Tap anywhere on the screen to immediately advance to the next image.
+## 🗺️ Status & Roadmap
 
+- [x] Big Clock & Date screen
+- [x] Live weather screen
+- [x] SD card photo slideshow
+- [x] Aura screen with clock, chip temp & 6-axis gravity ball
+- [x] Brightness, battery & Wi-Fi controls
 
-4. 🌈 Aura Visuals & Hardware Telemetry (In Development)
-
-• Combines a dynamic Aura ambient effect with a secondary clock display and real-time ESP32-S3 CPU temperature monitoring.
-• 🚧 Upcoming Feature — 6-Axis Gravity Ball: Soon to feature a color-shifting interactive ball driven by the onboard 6-axis IMU sensor (accelerometer/gyroscope). Tilting the device will roll the ball across the entire screen, creating vibrant visual trails as it passes over the Aura effect.
-
-5. ⚙️ System & Connectivity Settings
-
-• Brightness Control: On-screen slider/controls to adjust the LCD backlight intensity.
-• Battery Monitor: Displays live battery status and charge level.
-• Wi-Fi Manager: Handles initial network setup and internet connection status.
-
-
-🛠️ Hardware & Tech Stack
-
-• Microcontroller & Display: Waveshare ESP32-S3-Touch-LCD-1.9 (with onboard 6-axis IMU & microSD slot)
-• UI Framework: LVGL (Light and Versatile Graphics Library)
-• UI Design Tool: LCD Wizard
-• Weather Data: MET Norway Weather API
-
-
-🗺️ Roadmap
-
-• [x] Page 1: High-visibility Clock & Date UI
-• [x] Page 2: MET Weather API integration
-• [x] Page 3: SD Card PNG/JPEG viewer with 9s timer & touch skip
-• [x] Page 4: Aura visual effect + Clock + CPU Temperature
-• [x] Page 5: Brightness, Battery & Wi-Fi setup screen
-• [ ] Page 4 Upgrade: Integrate 6-axis IMU sensor to control the color-changing gravity ball physics over the Aura background
-• [ ] Code cleanup & final release optimization
 
 # AuraClockplus
 
