@@ -18,7 +18,7 @@ Just a magnificient Clock,Weather tool at ESP32-S3-Touch-LCD-1.9
 
 A sleek, multi-page smart desktop companion built for the ESP32-S3-Touch-LCD-1.9.
 AuraClockWeatherplus transforms your compact touchscreen ESP32-S3 board into a versatile desk gadget featuring real-time weather updates, a digital photo frame, ambient visual effects, and interactive hardware controls. Designed with LVGL and LCD Wizard, this project combines utility with eye-catching graphics.
-⚠️ Work in Progress: This project is actively under development. Core screens and hardware integrations are functional, with interactive physics features currently in the works!
+
 
 
 🖥️ Interface & Features (5 Interactive Pages)
